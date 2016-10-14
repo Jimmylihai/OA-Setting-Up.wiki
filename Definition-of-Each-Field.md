@@ -19,7 +19,7 @@
 ###For Self Service User
 选择该报表是所有地区的用户能查看还是在中国的用户能查看。
 
-###Setting the field for the report
+###Setting Fields 
 给相应的报表模板设置字段名称。
 
 ###Query
