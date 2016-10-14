@@ -22,4 +22,12 @@
 ###Setting the field of the report
 ![Setting the field of the report](http://i66.tinypic.com/157297q.png)
 
+###Query
+通过设置查询条件，查询不同员工的调休假信息，并且可以设置不用的模板。
+
+
+
+
+
+
 
