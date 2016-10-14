@@ -17,4 +17,9 @@
 为报表设置一个名称。
 
 ###For Self Service User
-选着该报表是所有地区的用户能查看还是在中国的用户能查看。
+选择该报表是所有地区的用户能查看还是在中国的用户能查看。
+
+###Setting the field of the report
+![Setting the field of the report](http://i66.tinypic.com/157297q.png)
+
+
