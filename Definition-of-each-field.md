@@ -20,7 +20,7 @@
 选择该报表是所有地区的用户能查看还是在中国的用户能查看。
 
 ###Setting the field of the report
-![Setting the field of the report](http://i66.tinypic.com/157297q.png)
+给相应的报表模板设置字段名称。
 
 ###Query
 通过设置查询条件，查询不同员工的调休假信息，并且可以设置不用的模板。
