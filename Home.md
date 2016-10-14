@@ -1,1 +1,1 @@
-Welcome to the OA-Setting-Up wiki!
+Welcome to the Flexible Leave Status Setting wiki!
